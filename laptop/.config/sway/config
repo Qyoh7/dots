@@ -13,7 +13,7 @@ set $menu rofi
 
 output * bg ~/.local/share/wallpapers/gruvbox-arch.png fill
 
-output eDP-1 resolution 1920x1080@60hz position 0,0
+output eDP-1 resolution 1920x1080@60hz scale 1.25
 
 # Autostart
 exec gammastep -O 4000
@@ -34,7 +34,7 @@ input type:pointer {
     pointer_accel -0.4
 }
 
-input 3141:32774:SONIX_YZ87 {
+input 1:1:AT_Translated_Set_2_keyboard {
     xkb_options caps:swapescape
 }
 
