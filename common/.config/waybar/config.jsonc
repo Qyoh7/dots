@@ -1,12 +1,11 @@
 {
-    "height": 24,
+    "height": 33,
     "spacing": 4,
 
     "modules-left": [
-        "hyprland/workspaces",
+        "sway/workspaces",
         "bluetooth",
         "custom/media",
-        "hyprland/window"
     ],
 
     "modules-center": [

@@ -20,8 +20,7 @@
 ----------------------------- */
 
 * {
-    font-family: "Fira Sans Semibold", "Font Awesome 6 Free", FontAwesome, sans-serif;
-    font-size: 13px;
+    font-size: 14px;
 }
 
 window#waybar {
@@ -45,10 +44,8 @@ window#waybar {
 #tray,
 #bluetooth,
 #mpd {
-    background: @surface;
     padding: 0 12px;
     margin: 4px 3px;
-    border-radius: 8px;
 }
 
 /* hover effect */
@@ -86,8 +83,8 @@ window#waybar {
     background: @surface-light;
 }
 
-#workspaces button.active {
-    background: @green;
+#workspaces button.active, #workspaces button.focused {
+    background: #83a598;
     color: #282828;
 }
 
@@ -166,7 +163,7 @@ window#waybar {
 ----------------------------- */
 
 #custom-media {
-    background: #98971a;
+    background: @purple;
     color: @text;
     padding: 0 12px;
     margin: 4px 6px;
