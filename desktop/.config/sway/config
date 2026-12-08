@@ -56,6 +56,9 @@ input 3141:32774:SONIX_YZ87 {
     bindsym $mod+b exec zen-browser -p Qyoh
     bindsym $mod+Shift+b exec zen-browser -p Zayden
 
+    bindsym $mod+down exec pactl set-sink-volume \@DEFAULT_SINK@ -5%
+    bindsym $mod+up exec pactl set-sink-volume \@DEFAULT_SINK@ +5%
+
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
     # Despite the name, also works for non-floating windows.
