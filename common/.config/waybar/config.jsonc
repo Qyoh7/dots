@@ -5,6 +5,7 @@
     "modules-left": [
         "sway/workspaces",
         "bluetooth",
+        "sway/mode",
         "custom/media",
     ],
 
