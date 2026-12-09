@@ -13,14 +13,14 @@ set $menu rofi
 
 output * bg ~/.local/share/wallpapers/gruvbox-arch.png fill
 
-output eDP-1 resolution 1920x1080@60hz scale 1.25
+output eDP-1 resolution 1920x1080@60hz
 
 # Autostart
 exec gammastep -O 4000
 exec waybar
 
 exec swayidle -w \
-         before-sleep 'swaylock -f -c 000000' \
+         before-sleep 'swaylock -f -c 8ec07c' \
 
 input type:touchpad {
     dwt enabled
@@ -32,6 +32,11 @@ input type:touchpad {
 input type:pointer {
     accel_profile "flat"
     pointer_accel -0.4
+}
+
+input 2:10:TPPS/2_Elan_TrackPoint {
+    accel_profile "flat"
+    pointer_accel -0.3
 }
 
 input 1:1:AT_Translated_Set_2_keyboard {
